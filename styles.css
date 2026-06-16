@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FahrzeugFuchs24 – Ehrliche Fahrzeugberatung & Vermittlung</title>
+  <meta name="description" content="FahrzeugFuchs24 unterstützt bei Fahrzeugbewertung, Verkaufshilfe, Vermittlung und Kaufberatung – persönlich, ehrlich und transparent.">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#start"><span class="fox">🦊</span><span>FahrzeugFuchs24.de</span></a>
+      <nav class="nav">
+        <a href="#leistungen">Leistungen</a>
+        <a href="#ueber">Über mich</a>
+        <a href="#preise">Preise</a>
+        <a href="#bewertungen">Bewertungen</a>
+        <a href="#kontakt" class="nav-cta">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="start">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Beratung · Verkaufshilfe · Vermittlung · Kaufbegleitung</p>
+          <h1>Ehrliche Fahrzeughilfe, wenn du kaufen, verkaufen oder den besten Preis rausholen willst.</h1>
+          <p class="lead">FahrzeugFuchs24 unterstützt dich persönlich bei Bewertung, Inserat, Verhandlung, Verkauf und Fahrzeugkauf. Nicht als anonymer Händler – sondern als ehrlicher Partner auf deiner Seite.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#kontakt">Fahrzeug anfragen</a>
+            <a class="btn secondary" href="https://g.page/r/Cb34av9RH6_EEBM/review" target="_blank" rel="noopener">Bewertung abgeben</a>
+          </div>
+          <div class="trust-row">
+            <span>✓ Persönlich</span>
+            <span>✓ Transparent</span>
+            <span>✓ Fahrzeuge aller Art</span>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="/assets/christopher-hermann.jpg" alt="Christopher von FahrzeugFuchs24" loading="eager">
+          <div class="card-caption">
+            <strong>Benzin im Blut.</strong>
+            <span>Über 40 Fahrzeuge selbst besessen, gekauft und verkauft.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="leistungen">
+      <div class="container">
+        <p class="eyebrow">Was ich für dich übernehme</p>
+        <h2>Fahrzeugservice mit menschlicher Komponente</h2>
+        <p class="section-intro">KI kann Daten liefern. Aber beim Fahrzeuggeschäft zählen Erfahrung, Gefühl für den Markt, saubere Kommunikation und Verhandlungsgeschick. Genau da setzt FahrzeugFuchs24 an.</p>
+        <div class="cards">
+          <article class="card"><h3>Fahrzeugbewertung</h3><p>Realistische Einschätzung von Marktpreis, Zustand, Ausstattung und Verkaufschancen – ehrlich und nachvollziehbar.</p></article>
+          <article class="card"><h3>Verkaufshilfe</h3><p>Inseratsoptimierung, Preisstrategie, Kommunikation mit Interessenten und Unterstützung bei der Abwicklung.</p></article>
+          <article class="card"><h3>Fahrzeugvermittlung</h3><p>Ich vertrete Fahrzeuge aller Art und suche den passenden Käufer – transparent, fair und zielgerichtet.</p></article>
+          <article class="card"><h3>Kaufberatung</h3><p>Unterstützung beim Traumfahrzeug: Inserate prüfen, Risiken erkennen, Preis verhandeln und Fehlkäufe vermeiden.</p></article>
+          <article class="card"><h3>Reparatur & Aufbereitung</h3><p>Über Partner können Reparaturen, Vorbereitung und Aufbereitung organisiert werden, damit dein Fahrzeug besser dasteht.</p></article>
+          <article class="card"><h3>Komplette Abwicklung</h3><p>Von der ersten Einschätzung bis zum Verkauf oder Kauf – mit persönlicher Begleitung statt alleiniger Online-Recherche.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section beige" id="ueber">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">Über FahrzeugFuchs24</p>
+          <h2>Aus Leidenschaft entstanden – nicht aus Zufall.</h2>
+          <p>Fahrzeuge und Motorräder sind seit Jahren meine Leidenschaft. Ich hatte bereits über 40 Fahrzeuge im Besitz, habe manche gewinnbringend verkauft, bei anderen aber auch Verluste erlebt. Genau diese Transparenz ist mir wichtig: Ich verspreche keine Märchen, sondern ehrliche Einschätzungen.</p>
+          <p>Angefangen hat alles damit, dass ich für Verwandte, Bekannte und Freunde Fahrzeuge gesucht, bewertet, verkauft und die komplette Abwicklung übernommen habe. Daraus ist FahrzeugFuchs24 entstanden.</p>
+          <p>Ein besonderer Fall war eine Familie, bei der die Tochter einen Unfallschaden verursacht hatte und danach nicht mehr an die Mutter zahlte. Die Sorge war groß, mit Verlust aus der Sache rauszugehen. Am Ende konnte ich das Fahrzeug trotz schwieriger Ausgangslage mit Gewinn verkaufen – etwas, womit die Mutter nie gerechnet hätte.</p>
+        </div>
+        <div class="quote-box">
+          <h3>Mein Anspruch</h3>
+          <p>Ich mache das aus Passion und Überzeugung. Benzin ist in meinem Blut – aber Ehrlichkeit bleibt der wichtigste Punkt.</p>
+          <ul>
+            <li>Fahrzeuge & Motorräder</li>
+            <li>Privatverkauf & Vermittlung</li>
+            <li>Kaufberatung & Preisprüfung</li>
+            <li>Transparente Kommunikation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="preise">
+      <div class="container price-wrap">
+        <div>
+          <p class="eyebrow">Preise</p>
+          <h2>Individuell statt starres Paket</h2>
+          <p>Je nach Aufwand, Fahrzeug, Ziel und gewünschter Begleitung liegt meine Leistung in der Regel im Bereich von <strong>399 € bis 1.299 €</strong>. Für jeden Fall erstelle ich ein individuelles Angebot.</p>
+        </div>
+        <a class="btn primary" href="#kontakt">Individuelles Angebot anfragen</a>
+      </div>
+    </section>
+
+    <section class="section dark" id="bewertungen">
+      <div class="container review-grid">
+        <div>
+          <p class="eyebrow">Vertrauen</p>
+          <h2>Deine Erfahrung hilft anderen.</h2>
+          <p>Du hast FahrzeugFuchs24 genutzt oder möchtest deine Erfahrung teilen? Dann freue ich mich über eine ehrliche Google-Bewertung.</p>
+        </div>
+        <a class="btn light" href="https://g.page/r/Cb34av9RH6_EEBM/review" target="_blank" rel="noopener">Google-Bewertung schreiben</a>
+      </div>
+    </section>
+
+    <section class="section" id="kontakt">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Kontakt</p>
+          <h2>Du willst dein Fahrzeug anbieten oder suchst Unterstützung beim Kauf?</h2>
+          <p>Schreib mir kurz, worum es geht: Fahrzeugtyp, Baujahr, Laufleistung, Zustand und dein Ziel. Ich melde mich mit einer ehrlichen Einschätzung.</p>
+        </div>
+        <form class="contact-form" name="kontakt" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="kontakt">
+          <label>Name<input name="name" required></label>
+          <label>E-Mail<input type="email" name="email" required></label>
+          <label>Telefon<input name="telefon"></label>
+          <label>Nachricht<textarea name="nachricht" rows="5" required></textarea></label>
+          <button class="btn primary" type="submit">Anfrage senden</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><strong>FahrzeugFuchs24.de</strong><p>Ehrliche Fahrzeugberatung, Verkaufshilfe und Vermittlung.</p></div>
+      <div><a href="#start">Start</a><a href="#leistungen">Leistungen</a><a href="#ueber">Über mich</a><a href="#kontakt">Kontakt</a></div>
+    </div>
+  </footer>
+</body>
+</html>
